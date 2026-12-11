@@ -238,7 +238,7 @@ export default function Projects() {
           transform: rotate(180deg);
           font-family: "Syne", sans-serif;
           font-weight: 700;
-          font-size: clamp(0.85rem, 1.1vw, 1.05rem);
+          font-size: clamp(0.85rem, 1.2vw, 1.6rem);
           letter-spacing: 0.01em;
           color: #e9e2d6;
           white-space: nowrap;
