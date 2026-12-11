@@ -86,10 +86,7 @@ export default function Projects() {
         </span>
       </div>
 
-      <div
-        className="pa-row"
-        onMouseLeave={() => setActive(0)}
-      >
+      <div className="pa-row">
         {projects.map((project, i) => {
           const isActive = i === active;
           return (
